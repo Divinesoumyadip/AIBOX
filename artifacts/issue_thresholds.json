@@ -1,0 +1,12 @@
+{
+  "laplacian_blur_threshold": 186.02,
+  "noise_std_threshold": 13.5,
+  "dark_brightness_threshold": 72.57,
+  "bright_brightness_threshold": 230.0,
+  "extreme_pixel_ratio_threshold": 0.18,
+  "fitting_method": "midpoint of p75(ACCEPTABLE) vs p25(DEGRADED) on val set",
+  "fitted_on": "validation set only (no test set contamination)",
+  "corruption_detection_note": "mbv disabled for real natural images (high natural texture variance); use extreme_pixel_ratio > 0.18 only",
+  "corruption_detection": "Block-variance (mean_block_variance) was removed from corruption detection. On real natural images, high-texture clean photos have higher block variance than some degraded images, making it an unreliable signal. Corruption is detected via extreme_pixel_ratio > 0.18 only (fitted on val set).",
+  "noise_calibration_note": "Noise distributions overlap significantly between ACCEPTABLE and DEGRADED (natural JPEGs have inherent residual noise). Threshold set to p90 of val ACCEPTABLE images (13.5) to avoid false positives on clean JPEG photos."
+}

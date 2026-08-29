@@ -1,0 +1,280 @@
+{
+  "model_type": "CompactQualityCNN (plain Conv2d, NOT depthwise separable)",
+  "note": "Compact 14K-param CNN, 30 real epochs. Evaluated on full 832-image test set.",
+  "dataset": "Real photographs (scikit-image + OpenCV samples), 14 degradation types",
+  "random_seed": 42,
+  "num_epochs_trained": 30,
+  "train_subset_per_class": 64,
+  "best_val_loss": 0.9214587781164382,
+  "best_val_acc": 0.5444444444444444,
+  "test_set_size": 832,
+  "test_metrics": {
+    "accuracy": 0.44711538461538464,
+    "f1_macro": 0.42365267132070383,
+    "roc_auc": 0.7174793021885085,
+    "confusion_matrix": [
+      [
+        208,
+        0,
+        0
+      ],
+      [
+        207,
+        61,
+        68
+      ],
+      [
+        185,
+        0,
+        103
+      ]
+    ],
+    "per_class": {
+      "ACCEPTABLE": {
+        "precision": 0.3466666666666667,
+        "recall": 1.0,
+        "f1-score": 0.5148514851485149,
+        "support": 208.0
+      },
+      "DEGRADED": {
+        "precision": 1.0,
+        "recall": 0.18154761904761904,
+        "f1-score": 0.30730478589420657,
+        "support": 336.0
+      },
+      "DEFECTIVE": {
+        "precision": 0.6023391812865497,
+        "recall": 0.3576388888888889,
+        "f1-score": 0.44880174291938996,
+        "support": 288.0
+      },
+      "accuracy": 0.44711538461538464,
+      "macro avg": {
+        "precision": 0.6496686159844055,
+        "recall": 0.5130621693121693,
+        "f1-score": 0.42365267132070383,
+        "support": 832.0
+      },
+      "weighted avg": {
+        "precision": 0.6990148448043185,
+        "recall": 0.44711538461538464,
+        "f1-score": 0.40817117660111635,
+        "support": 832.0
+      }
+    }
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_acc": 0.3281,
+      "val_acc": 0.3333,
+      "train_loss": 1.1262,
+      "val_loss": 1.0989
+    },
+    {
+      "epoch": 2,
+      "train_acc": 0.4115,
+      "val_acc": 0.4222,
+      "train_loss": 1.046,
+      "val_loss": 1.0753
+    },
+    {
+      "epoch": 3,
+      "train_acc": 0.4115,
+      "val_acc": 0.5667,
+      "train_loss": 1.0203,
+      "val_loss": 1.0419
+    },
+    {
+      "epoch": 4,
+      "train_acc": 0.4583,
+      "val_acc": 0.5111,
+      "train_loss": 1.0034,
+      "val_loss": 1.0219
+    },
+    {
+      "epoch": 5,
+      "train_acc": 0.474,
+      "val_acc": 0.5556,
+      "train_loss": 1.0026,
+      "val_loss": 1.0052
+    },
+    {
+      "epoch": 6,
+      "train_acc": 0.4635,
+      "val_acc": 0.5,
+      "train_loss": 0.9832,
+      "val_loss": 0.9924
+    },
+    {
+      "epoch": 7,
+      "train_acc": 0.4583,
+      "val_acc": 0.4889,
+      "train_loss": 0.9798,
+      "val_loss": 0.9824
+    },
+    {
+      "epoch": 8,
+      "train_acc": 0.4688,
+      "val_acc": 0.5333,
+      "train_loss": 0.9607,
+      "val_loss": 0.9736
+    },
+    {
+      "epoch": 9,
+      "train_acc": 0.4948,
+      "val_acc": 0.5222,
+      "train_loss": 0.9489,
+      "val_loss": 0.9672
+    },
+    {
+      "epoch": 10,
+      "train_acc": 0.5312,
+      "val_acc": 0.5222,
+      "train_loss": 0.9533,
+      "val_loss": 0.9637
+    },
+    {
+      "epoch": 11,
+      "train_acc": 0.526,
+      "val_acc": 0.5333,
+      "train_loss": 0.9238,
+      "val_loss": 0.9616
+    },
+    {
+      "epoch": 12,
+      "train_acc": 0.4792,
+      "val_acc": 0.5444,
+      "train_loss": 0.9649,
+      "val_loss": 0.9623
+    },
+    {
+      "epoch": 13,
+      "train_acc": 0.5156,
+      "val_acc": 0.5556,
+      "train_loss": 0.943,
+      "val_loss": 0.9568
+    },
+    {
+      "epoch": 14,
+      "train_acc": 0.526,
+      "val_acc": 0.5222,
+      "train_loss": 0.9119,
+      "val_loss": 0.9585
+    },
+    {
+      "epoch": 15,
+      "train_acc": 0.5208,
+      "val_acc": 0.5444,
+      "train_loss": 0.9087,
+      "val_loss": 0.9561
+    },
+    {
+      "epoch": 16,
+      "train_acc": 0.5104,
+      "val_acc": 0.5333,
+      "train_loss": 0.9206,
+      "val_loss": 0.9564
+    },
+    {
+      "epoch": 17,
+      "train_acc": 0.526,
+      "val_acc": 0.5444,
+      "train_loss": 0.8903,
+      "val_loss": 0.9431
+    },
+    {
+      "epoch": 18,
+      "train_acc": 0.5469,
+      "val_acc": 0.5444,
+      "train_loss": 0.9015,
+      "val_loss": 0.9324
+    },
+    {
+      "epoch": 19,
+      "train_acc": 0.5729,
+      "val_acc": 0.5444,
+      "train_loss": 0.8888,
+      "val_loss": 0.9266
+    },
+    {
+      "epoch": 20,
+      "train_acc": 0.5521,
+      "val_acc": 0.5444,
+      "train_loss": 0.8985,
+      "val_loss": 0.9215
+    },
+    {
+      "epoch": 21,
+      "train_acc": 0.5208,
+      "val_acc": 0.5556,
+      "train_loss": 0.8914,
+      "val_loss": 0.9232
+    },
+    {
+      "epoch": 22,
+      "train_acc": 0.5469,
+      "val_acc": 0.5556,
+      "train_loss": 0.8739,
+      "val_loss": 0.9239
+    },
+    {
+      "epoch": 23,
+      "train_acc": 0.5312,
+      "val_acc": 0.5556,
+      "train_loss": 0.884,
+      "val_loss": 0.9248
+    },
+    {
+      "epoch": 24,
+      "train_acc": 0.5781,
+      "val_acc": 0.5444,
+      "train_loss": 0.8738,
+      "val_loss": 0.9264
+    },
+    {
+      "epoch": 25,
+      "train_acc": 0.5729,
+      "val_acc": 0.5444,
+      "train_loss": 0.8814,
+      "val_loss": 0.927
+    },
+    {
+      "epoch": 26,
+      "train_acc": 0.5625,
+      "val_acc": 0.5556,
+      "train_loss": 0.8954,
+      "val_loss": 0.9265
+    },
+    {
+      "epoch": 27,
+      "train_acc": 0.5521,
+      "val_acc": 0.5556,
+      "train_loss": 0.8881,
+      "val_loss": 0.9256
+    },
+    {
+      "epoch": 28,
+      "train_acc": 0.5885,
+      "val_acc": 0.5556,
+      "train_loss": 0.8756,
+      "val_loss": 0.9236
+    },
+    {
+      "epoch": 29,
+      "train_acc": 0.5677,
+      "val_acc": 0.5556,
+      "train_loss": 0.8797,
+      "val_loss": 0.9238
+    },
+    {
+      "epoch": 30,
+      "train_acc": 0.5208,
+      "val_acc": 0.5556,
+      "train_loss": 0.9073,
+      "val_loss": 0.9242
+    }
+  ],
+  "timestamp": "2026-08-29T13:26:28",
+  "model_version": "3.0.0"
+}

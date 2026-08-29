@@ -1,0 +1,253 @@
+{
+  "model_type": "RandomForestClassifier",
+  "random_seed": 42,
+  "label_map": {
+    "ACCEPTABLE": 0,
+    "DEGRADED": 1,
+    "DEFECTIVE": 2
+  },
+  "label_names": [
+    "ACCEPTABLE",
+    "DEGRADED",
+    "DEFECTIVE"
+  ],
+  "feature_count": 27,
+  "tuning_results": {
+    "best_params": {
+      "class_weight": null,
+      "max_depth": 20,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 100
+    },
+    "best_val_f1": 0.8841717829671546
+  },
+  "evaluation_results": [
+    {
+      "split": "train",
+      "accuracy": 0.999732905982906,
+      "f1_macro": 0.9996933819333959,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          936,
+          0,
+          0
+        ],
+        [
+          0,
+          1512,
+          0
+        ],
+        [
+          1,
+          0,
+          1295
+        ]
+      ],
+      "per_class_metrics": {
+        "ACCEPTABLE": {
+          "precision": 0.9989327641408752,
+          "recall": 1.0,
+          "f1-score": 0.999466097170315,
+          "support": 936.0
+        },
+        "DEGRADED": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1512.0
+        },
+        "DEFECTIVE": {
+          "precision": 1.0,
+          "recall": 0.9992283950617284,
+          "f1-score": 0.9996140486298727,
+          "support": 1296.0
+        },
+        "accuracy": 0.999732905982906,
+        "macro avg": {
+          "precision": 0.999644254713625,
+          "recall": 0.9997427983539096,
+          "f1-score": 0.9996933819333959,
+          "support": 3744.0
+        },
+        "weighted avg": {
+          "precision": 0.9997331910352188,
+          "recall": 0.999732905982906,
+          "f1-score": 0.9997329257413808,
+          "support": 3744.0
+        }
+      }
+    },
+    {
+      "split": "validation",
+      "accuracy": 0.8918269230769231,
+      "f1_macro": 0.8841717829671546,
+      "roc_auc": 0.9809473190609527,
+      "confusion_matrix": [
+        [
+          167,
+          20,
+          21
+        ],
+        [
+          3,
+          325,
+          8
+        ],
+        [
+          18,
+          20,
+          250
+        ]
+      ],
+      "per_class_metrics": {
+        "ACCEPTABLE": {
+          "precision": 0.8882978723404256,
+          "recall": 0.8028846153846154,
+          "f1-score": 0.8434343434343434,
+          "support": 208.0
+        },
+        "DEGRADED": {
+          "precision": 0.8904109589041096,
+          "recall": 0.9672619047619048,
+          "f1-score": 0.927246790299572,
+          "support": 336.0
+        },
+        "DEFECTIVE": {
+          "precision": 0.8960573476702509,
+          "recall": 0.8680555555555556,
+          "f1-score": 0.8818342151675485,
+          "support": 288.0
+        },
+        "accuracy": 0.8918269230769231,
+        "macro avg": {
+          "precision": 0.8915887263049287,
+          "recall": 0.8794006919006918,
+          "f1-score": 0.8841717829671546,
+          "support": 832.0
+        },
+        "weighted avg": {
+          "precision": 0.8918372064514682,
+          "recall": 0.8918269230769231,
+          "f1-score": 0.8905739410375644,
+          "support": 832.0
+        }
+      }
+    },
+    {
+      "split": "test",
+      "accuracy": 0.8473557692307693,
+      "f1_macro": 0.836230748294061,
+      "roc_auc": 0.9555508989342923,
+      "confusion_matrix": [
+        [
+          151,
+          37,
+          20
+        ],
+        [
+          7,
+          321,
+          8
+        ],
+        [
+          24,
+          31,
+          233
+        ]
+      ],
+      "per_class_metrics": {
+        "ACCEPTABLE": {
+          "precision": 0.8296703296703297,
+          "recall": 0.7259615384615384,
+          "f1-score": 0.7743589743589744,
+          "support": 208.0
+        },
+        "DEGRADED": {
+          "precision": 0.8251928020565553,
+          "recall": 0.9553571428571429,
+          "f1-score": 0.8855172413793103,
+          "support": 336.0
+        },
+        "DEFECTIVE": {
+          "precision": 0.89272030651341,
+          "recall": 0.8090277777777778,
+          "f1-score": 0.848816029143898,
+          "support": 288.0
+        },
+        "accuracy": 0.8473557692307693,
+        "macro avg": {
+          "precision": 0.8491944794134317,
+          "recall": 0.8301154863654864,
+          "f1-score": 0.836230748294061,
+          "support": 832.0
+        },
+        "weighted avg": {
+          "precision": 0.8496870893489101,
+          "recall": 0.8473557692307693,
+          "f1-score": 0.8450234088504297,
+          "support": 832.0
+        }
+      }
+    }
+  ],
+  "timestamp": "2026-08-29T12:12:20",
+  "model_version": "1.0.0",
+  "test_metrics_single_run": {
+    "accuracy": 0.8474,
+    "f1_macro": 0.8362,
+    "roc_auc": 0.9555508989342923,
+    "confusion_matrix": [
+      [
+        151,
+        37,
+        20
+      ],
+      [
+        7,
+        321,
+        8
+      ],
+      [
+        24,
+        31,
+        233
+      ]
+    ],
+    "per_class": {
+      "ACCEPTABLE": {
+        "precision": 0.8296703296703297,
+        "recall": 0.7259615384615384,
+        "f1-score": 0.7743589743589744,
+        "support": 208.0
+      },
+      "DEGRADED": {
+        "precision": 0.8251928020565553,
+        "recall": 0.9553571428571429,
+        "f1-score": 0.8855172413793103,
+        "support": 336.0
+      },
+      "DEFECTIVE": {
+        "precision": 0.89272030651341,
+        "recall": 0.8090277777777778,
+        "f1-score": 0.848816029143898,
+        "support": 288.0
+      },
+      "accuracy": 0.8473557692307693,
+      "macro avg": {
+        "precision": 0.8491944794134317,
+        "recall": 0.8301154863654864,
+        "f1-score": 0.836230748294061,
+        "support": 832.0
+      },
+      "weighted avg": {
+        "precision": 0.8496870893489101,
+        "recall": 0.8473557692307693,
+        "f1-score": 0.8450234088504297,
+        "support": 832.0
+      }
+    }
+  },
+  "note": "test_metrics_single_run comes from ablation_study.py single eval run on full test set."
+}

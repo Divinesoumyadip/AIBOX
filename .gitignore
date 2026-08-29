@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Dataset (large, regenerate with generate_dataset.py)
+data/
+
+# Database
+*.db
+*.sqlite
+
+# Heatmaps (generated at runtime)
+heatmaps/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution
+*.tar.gz
+*.zip
+
+# Test database
+test_image_quality.db
+
+# NOTE: artifacts/ is intentionally NOT ignored.
+# Trained models (rf_model.pkl, cnn_best.pth, fusion_weights.json,
+# issue_thresholds.json) are committed so Docker cold-start works
+# without retraining. Use git-lfs for large files if needed.

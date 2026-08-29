@@ -1,0 +1,47 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: imageqc-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - ARTIFACTS_DIR=/app/artifacts
+      - HEATMAPS_DIR=/app/heatmaps
+      - DATABASE_URL=sqlite:////app/data/image_quality.db
+      - ALLOWED_ORIGINS=http://localhost:3000,http://localhost:80
+      - MAX_UPLOAD_SIZE_MB=20
+    volumes:
+      - heatmaps:/app/heatmaps
+      - db_data:/app/data
+      # NOTE: NO artifacts volume — artifacts are baked into the image via COPY
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 30s
+      timeout: 10s
+      start_period: 90s
+      retries: 5
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_BASE_URL=http://localhost:8000
+    container_name: imageqc-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  heatmaps:
+    driver: local
+  db_data:
+    driver: local
